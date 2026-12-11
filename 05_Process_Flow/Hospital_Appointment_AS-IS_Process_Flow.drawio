@@ -1,0 +1,82 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="rQBOccvYMCGZ3uzH4UFk">
+    <mxGraphModel dx="1720" dy="1014" grid="1" gridSize="10" guides="0" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1400" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="kwzv20tJBmvRQaugYnVs-17" edge="1" parent="1" source="kwzv20tJBmvRQaugYnVs-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="kwzv20tJBmvRQaugYnVs-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kwzv20tJBmvRQaugYnVs-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#B9E0A5;fontStyle=1;fontColor=#388E3C;strokeColor=#388E3C;" value="&lt;strong&gt;START&lt;/strong&gt;" vertex="1">
+          <mxGeometry height="40" width="90" x="365" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="kwzv20tJBmvRQaugYnVs-18" edge="1" parent="1" source="kwzv20tJBmvRQaugYnVs-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="kwzv20tJBmvRQaugYnVs-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kwzv20tJBmvRQaugYnVs-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#D5E8D4;fontColor=#7EA6E0;strokeColor=#7EA6E0;" value="&lt;strong&gt;Patient Requests Appointment&lt;/strong&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="kwzv20tJBmvRQaugYnVs-19" edge="1" parent="1" source="kwzv20tJBmvRQaugYnVs-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="kwzv20tJBmvRQaugYnVs-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kwzv20tJBmvRQaugYnVs-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#7EA6E0;fontColor=#7EA6E0;fontStyle=1" value="&lt;strong&gt;Hospital Staff Checks Appointment Availability&lt;/strong&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="kwzv20tJBmvRQaugYnVs-20" edge="1" parent="1" source="kwzv20tJBmvRQaugYnVs-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="kwzv20tJBmvRQaugYnVs-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kwzv20tJBmvRQaugYnVs-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontColor=#7EA6E0;fillColor=#D5E8D4;strokeColor=#7EA6E0;" value="&lt;strong&gt;Appointment Scheduled Manually&lt;/strong&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="kwzv20tJBmvRQaugYnVs-21" edge="1" parent="1" source="kwzv20tJBmvRQaugYnVs-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="kwzv20tJBmvRQaugYnVs-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kwzv20tJBmvRQaugYnVs-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#7EA6E0;fontColor=#7EA6E0;" value="&lt;strong&gt;Patient Receives Appointment Details&lt;/strong&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="kwzv20tJBmvRQaugYnVs-11" edge="1" parent="1" source="kwzv20tJBmvRQaugYnVs-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kwzv20tJBmvRQaugYnVs-8">
+          <mxGeometry relative="1" x="-0.0581" as="geometry">
+            <mxPoint x="280" y="590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kwzv20tJBmvRQaugYnVs-13" connectable="0" parent="kwzv20tJBmvRQaugYnVs-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="YES" vertex="1">
+          <mxGeometry relative="1" x="0.2516" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kwzv20tJBmvRQaugYnVs-6" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontStyle=1;fontColor=#D99000;fillColor=#FFFFCC;strokeColor=#C62828;" value="&lt;strong&gt;Patient Attends Appointment?&lt;/strong&gt;" vertex="1">
+          <mxGeometry height="110" width="150" x="335" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="kwzv20tJBmvRQaugYnVs-23" edge="1" parent="1" source="kwzv20tJBmvRQaugYnVs-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="kwzv20tJBmvRQaugYnVs-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kwzv20tJBmvRQaugYnVs-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#B9E0A5;strokeColor=#388E3C;fontStyle=1;fontColor=#388E3C;" value="&lt;strong&gt;Patient Attends Consultation&lt;/strong&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="220" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="kwzv20tJBmvRQaugYnVs-25" edge="1" parent="1" source="kwzv20tJBmvRQaugYnVs-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="kwzv20tJBmvRQaugYnVs-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kwzv20tJBmvRQaugYnVs-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontColor=#FF99CC;fillColor=#FFCCFF;strokeColor=#FF99CC;" value="&lt;strong&gt;Appointment Missed (No-Show)&lt;/strong&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="490" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="kwzv20tJBmvRQaugYnVs-12" edge="1" parent="1" source="kwzv20tJBmvRQaugYnVs-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.567;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="kwzv20tJBmvRQaugYnVs-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kwzv20tJBmvRQaugYnVs-14" connectable="0" parent="kwzv20tJBmvRQaugYnVs-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="NO" vertex="1">
+          <mxGeometry relative="1" x="0.2308" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kwzv20tJBmvRQaugYnVs-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFCCFF;strokeColor=#FF99CC;fontStyle=1;fontColor=#FF99CC;" value="&lt;strong&gt;Appointment Slot Remains Unused&lt;/strong&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="490" y="910" as="geometry" />
+        </mxCell>
+        <mxCell id="kwzv20tJBmvRQaugYnVs-16" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#B9E0A5;fontColor=#388E3C;fontStyle=1;strokeColor=#388E3C;" value="&lt;strong&gt;END&lt;/strong&gt;" vertex="1">
+          <mxGeometry height="50" width="80" x="240" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="kwzv20tJBmvRQaugYnVs-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontFamily=Helvetica;fontSize=20;fontColor=#17324D;" value="&lt;strong&gt;HOSPITAL APPOINTMENT PROCESS – AS-IS&lt;/strong&gt;" vertex="1">
+          <mxGeometry height="30" width="480" x="210" y="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
